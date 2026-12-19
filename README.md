@@ -134,3 +134,5 @@ This project is licensed under the MIT License.
 **Abhijit Bhattacharjya**
 
 GitHub: https://github.com/abhijit384
+
+LinkedIn: https://www.linkedin.com/in/abhijit-bhattacharjya
